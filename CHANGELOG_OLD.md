@@ -1,4 +1,10 @@
 # Older changes
+## 1.5.5 (2026-11-03)
+* (bluefox) Dimmer: the popup shows the value in percent on the bar (can be hidden in the widget settings)
+* (bluefox) Pages with "Include scenes" or "Include actions" show only the scenes and actions of the current floor, the same as with "Exclude"
+* (bluefox) Menu settings: "Include scenes/actions" offers only the items assigned to floors and shows which ones are visible on every floor
+* (bluefox) Updated packages
+
 ## 1.5.4 (2026-10-28)
 * (bluefox) Home page shows the info even if no scenes and no actions are defined
 * (bluefox) Info groups wrap instead of pushing the right side out of the screen; the width of info lines is configurable

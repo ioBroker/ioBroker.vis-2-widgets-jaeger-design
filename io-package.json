@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-jaeger-design",
-    "version": "1.5.9",
+    "version": "1.5.10",
     "news": {
+      "1.5.10": {
+        "en": "\"Show info\" of floors and pages works again when the info is switched off on the home page: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "de": "„Info anzeigen“ von Stockwerken und Seiten funktioniert wieder, wenn es auf der Homepage aus ist: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "ru": "Функция «Показать информацию» этажей и страниц снова работает, когда информация выключена на главной странице: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "pt": "A opção “Mostrar informações” de pisos e páginas volta a funcionar na página inicial: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "nl": "„Informatie weergeven” van verdiepingen en pagina's werkt weer als de informatie is uitgeschakeld op de startpagina: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "fr": "« Afficher les informations » des étages et des pages fonctionne à nouveau sur la page d'accueil : https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "it": "«Mostra info» di piani e pagine funziona di nuovo se i dati sono spenti in home page: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "es": "«Mostrar información» de pisos y páginas vuelve a funcionar cuando está desactivado en la página principal: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "pl": "„Pokaż informacje” pięter i stron działa ponownie, gdy informacje są wyłączone na stronie głównej: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "uk": "«Показати інформацію» поверхів і сторінок знову працює, коли інформація вимкнена на домашній сторінці: https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150",
+        "zh-cn": "关闭主页上的信息后，楼层和页面的 “显示信息” 将再次起作用：https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/150"
+      },
       "1.5.9": {
         "en": "Info entries can show a symbol in front of the name or instead of it",
         "de": "Infoeinträge können ein Symbol vor oder statt dem Namen haben",
@@ -80,19 +93,6 @@
         "pl": "Strona główna pokazuje informacje, nawet jeśli nie są zdefiniowane żadne sceny ani żadne działania\nGrupy informacji zawijają się zamiast wypychać prawą stronę z ekranu; szerokość linii informacyjnych jest konfigurowalna\nWidżet stanu: w przypadku liczb wyświetlanych tylko kolor nie zależy już od maksymalnej wartości obiektu\nTermostat: przycisk zasilania można odwrócić (np. w trybie sterowania HomeMaticip)\nKamery: obraz jest wymieniany dopiero po całkowitym załadowaniu następnego obrazu, więc już nie znika",
         "uk": "Домашня сторінка показує інформацію, навіть якщо не визначено жодних сцен і дій\nІнформаційні групи обертаються замість того, щоб виштовхувати праву сторону з екрана; ширина інформаційних рядків налаштовується\nВіджет стану: для чисел, що відображаються лише на дисплеї, колір більше не залежить від максимального значення об'єкта\nТермостат: кнопка живлення може бути перевернута (наприклад, для режиму управління HomeMaticip)\nКамери: зображення замінюється лише після того, як наступне зображення було завантажено повністю, тому воно більше не зникає",
         "zh-cn": "即使没有定义场景和动作，主页也会显示信息\n信息组会自动换行，而不是将右侧推出屏幕；信息行的宽度是可配置的\n状态控件：对于仅显示的数字，颜色不再取决于对象的最大值\n恒温器：电源按钮可以倒置（例如，用于 HomeMaticIP 控制模式）\n相机：只有在下一张图像完全加载后才会替换图像，因此图像不会再消失"
-      },
-      "1.5.2": {
-        "en": "Shutter and dimmer popups: percent and memory buttons have the widget height on mobile devices",
-        "de": "Shutter- und Dimmer-Popups: Prozent- und Speichertasten auf Mobilgeräten",
-        "ru": "Всплывающие окна с затвором и диммером: кнопки процентов и памяти имеют высоту виджета на мобильных устройствах",
-        "pt": "Obturador e dimmer: botões de porcentagem e memória têm a altura do widget em dispositivos móveis",
-        "nl": "Pop-ups met sluiter en dimmer: de procent- en geheugenknoppen hebben de hoogte van de widget op mobiele apparaten",
-        "fr": "Volet et gradateur : les boutons % et mémoire ont la hauteur du widget sur les appareils mobiles",
-        "it": "Popup Shutter e dimmer: i tasti% e memory hanno l'altezza del widget sui dispositivi mobili",
-        "es": "Obturador y atenuador: los botones de porcentaje y memoria tienen la altura del widget en los dispositivos móviles",
-        "pl": "Wyskakujące okienka migawki i ściemniacze: procent i przyciski pamięci mają wysokość widżetu na urządzeniach mobilnych",
-        "uk": "Спливаючі вікна затвора та диммера: кнопки відсотків та пам'яті мають висоту віджета на мобільних пристроях",
-        "zh-cn": "快门和调光器弹出窗口：百分比和内存按钮具有移动设备上的小部件高度"
       }
     },
     "licenseInformation": {
