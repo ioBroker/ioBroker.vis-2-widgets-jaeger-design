@@ -1,4 +1,7 @@
 # Older changes
+## 1.5.6 (2026-11-03)
+* (bluefox) Scene widgets placed in a page no longer get a too big font and save button on mobile phones
+
 ## 1.5.5 (2026-11-03)
 * (bluefox) Dimmer: the popup shows the value in percent on the bar (can be hidden in the widget settings)
 * (bluefox) Pages with "Include scenes" or "Include actions" show only the scenes and actions of the current floor, the same as with "Exclude"
