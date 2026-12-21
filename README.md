@@ -12,7 +12,7 @@ Videos wie die Widgets benutzt werden können, kann man [hier](https://www.youtu
 
 Für deutsche Version sehe [hier](docs/README_de.md)
 
-## Commercial use
+## License required
 Please note that there is no free version of this adapter. A license must be purchased to use these widgets (current price: €50 incl. VAT).  
 However, you can install them and try them out in the editor for free.
 
@@ -155,6 +155,9 @@ The JAEGER design was developed by Dr.-Ing. Marc Jäger, [JAEGER Wohn- & Gebäud
     ### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (bluefox) Corrected the license type in io-package.json to "paid": the widgets always require a license (https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/154)
+
 ### 1.5.11 (2026-12-19)
 * (bluefox) A menu item can hide the title of its page ("Hide title"): https://github.com/ioBroker/ioBroker.vis-2-widgets-jaeger-design/issues/149
 * (bluefox) Added the font sizes of the page title and subtitle to the layout settings. The labels of the other sizes now say what they change: the title and subtitle of scenes and actions, and the values of thermostat and dimmer
